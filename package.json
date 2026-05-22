@@ -1,36 +1,37 @@
 {
-  "name": "docstore",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "engines": {
-    "node": ">= 24",
-    "pnpm": ">= 10"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/heitorl/docstore.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
-  "bugs": {
-    "url": "https://github.com/heitorl/docstore/issues"
-  },
-  "homepage": "https://github.com/heitorl/docstore#readme",
-  "devDependencies": {
-    "@eslint/js": "^10.0.1",
-    "@types/node": "^25.9.1",
-    "eslint": "^10.4.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-simple-import-sort": "^13.0.0",
-    "globals": "^17.6.0",
-    "prettier": "^3.8.3",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.59.4"
-  }
+    "name": "docstore",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "vitest"
+    },
+    "engines": {
+        "node": ">= 24",
+        "pnpm": ">= 10"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/heitorl/docstore.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "bugs": {
+        "url": "https://github.com/heitorl/docstore/issues"
+    },
+    "homepage": "https://github.com/heitorl/docstore#readme",
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@types/node": "^25.9.1",
+        "eslint": "^10.4.0",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-simple-import-sort": "^13.0.0",
+        "globals": "^17.6.0",
+        "prettier": "^3.8.3",
+        "typescript": "^6.0.3",
+        "typescript-eslint": "^8.59.4",
+        "vitest": "^4.1.7"
+    }
 }
